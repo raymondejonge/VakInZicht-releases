@@ -12,6 +12,14 @@ en niet Apple-genotariseerd. Maak vóór installeren een actuele gegevensback-up
 Bestaande brugversies kunnen hetzelfde pakket via de ondertekende app-updater
 ontvangen. Tussenupdates zijn niet nodig.
 
+## Versie 1.3.28
+
+[Release-uitleg](RELEASE-NOTES-1.3.28.md) ·
+[Installer 1.3.28](VakInZicht%20Kunstvakken%201.3.28.pkg) ·
+[Controlesommen](CHECKSUMS-1.3.28.txt)
+
+- MusicBox-import blokkert niet meer tijdens automatische opslag en stelt bij een unieke voornaam binnen de klas een leerlingkoppeling voor.
+
 ## Versie 1.3.27
 
 [Release-uitleg](RELEASE-NOTES-1.3.27.md) ·
