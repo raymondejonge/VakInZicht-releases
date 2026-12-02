@@ -1,11 +1,11 @@
 {
-  "version": "1.3.26",
-  "notes": "Wat is nieuw?\n\n• Theorietoetsen klaarzetten en het toetsplan downloaden. Resultaten handmatig invoeren of uit MusicBox importeren.\n• De lesteller telt door na het geplande aantal en werkt ook zonder planning. Toetsen tellen niet mee als les.\n• Leerlingniveaus naar keuze naast de namen tonen bij beoordelingen\n• Kleine bugfixes.",
-  "pub_date": "2026-12-02T20:45:04.880Z",
+  "version": "1.3.27",
+  "notes": "Wat is nieuw?\n\n• Theorietoetsen klaarzetten en het toetsplan downloaden. Leg de maximale punten meteen vast en voer daarna scores in of importeer ze uit MusicBox.\n• De lesteller telt door na het geplande aantal en werkt ook zonder planning. Toetsen tellen niet mee als les.\n• Leerlingniveaus naar keuze naast de namen tonen bij beoordelingen\n• Kleine bugfixes.",
+  "pub_date": "2026-12-02T21:33:31.474Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeDFpTXRYaFJWdGd1a0VjbmM0b1lnYjVYL2VwUERnWnB4TGVtbkNUdjJ0c0c1bVZ6Tk5rcE54NEJiRkp4TWRBK1NKNDdlYVZhMGRSTTY1WngrRVNwWFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQ0MzAzCWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6CjJKMXhsK01YUDFXRmZ0N0t1VGJjWVFIWVd1eDkxR1FyWktyRVhDT1poSEZMYm8vRkZJTS80ZVpTb1MzK29SWjdibzBVeHI2c1o0bVhLa3BrYVNDcENRPT0K",
-      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.3.26_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeC90cHZudDFPOWlUbGpESnBITm5uY1pEV1ZldmwxeTg3MG1KYisyRU13Umtvc2lmMExVY1I5Z2k1WWJJS1lYa29hVFRwNS9tM0NFL3JGR2pFMCtucWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQ3MjEwCWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6CndVSEpJTFMxbk9zVjFGK3loMjU0aEVZVFVvOHU0UytWRjBsS05mKy92aEpKdUZHWUFzYkhkUWFsUjFxdGtIbm80Tk5aMU5wVFZOYVR3S2VnU0F1NkRBPT0K",
+      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.3.27_aarch64.app.tar.gz"
     }
   }
 }
