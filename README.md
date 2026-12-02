@@ -12,6 +12,17 @@ en niet Apple-genotariseerd. Maak vóór installeren een actuele gegevensback-up
 Bestaande brugversies kunnen hetzelfde pakket via de ondertekende app-updater
 ontvangen. Tussenupdates zijn niet nodig.
 
+## Versie 1.3.23
+
+[Release-uitleg](RELEASE-NOTES-1.3.23.md) ·
+[Installer 1.3.23](VakInZicht%20Kunstvakken%201.3.23.pkg) ·
+[Controlesommen](CHECKSUMS-1.3.23.txt)
+
+- Theorietoetsen klaarzetten en het toetsplan downloaden. Resultaten handmatig invoeren of uit MusicBox importeren, met controle op afwijkingen.
+- De lesteller telt door na het geplande aantal en werkt ook zonder planning. Toetsen tellen niet mee als les.
+- Leerlingniveaus naar keuze naast de namen tonen bij praktijkbeoordelingen en nieuwe theorietoetsen.
+- Kleine bugfixes.
+
 ## Versie 1.3.22
 
 [Release-uitleg](RELEASE-NOTES-1.3.22.md) ·
