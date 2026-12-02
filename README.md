@@ -12,6 +12,14 @@ en niet Apple-genotariseerd. Maak vóór installeren een actuele gegevensback-up
 Bestaande brugversies kunnen hetzelfde pakket via de ondertekende app-updater
 ontvangen. Tussenupdates zijn niet nodig.
 
+## Versie 1.3.26
+
+[Release-uitleg](RELEASE-NOTES-1.3.26.md) ·
+[Installer 1.3.26](VakInZicht%20Kunstvakken%201.3.26.pkg) ·
+[Controlesommen](CHECKSUMS-1.3.26.txt)
+
+- Theorietoetsen: stabiele uitlijning, zichtbare leerlingen, één opslag per concept en berekende punten overnemen bij 100%.
+
 ## Versie 1.3.25
 
 [Release-uitleg](RELEASE-NOTES-1.3.25.md) ·
