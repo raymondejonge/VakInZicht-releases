@@ -1,11 +1,11 @@
 {
-  "version": "1.3.24",
-  "notes": "Wat is nieuw?\n\n• De knop Volgende werkt weer bij het aanmaken van een theorietoets.\n• Theorietoetsen klaarzetten en het toetsplan downloaden. Resultaten handmatig invoeren of uit MusicBox importeren, met controle op afwijkingen.\n• De lesteller telt door na het geplande aantal en werkt ook zonder planning. Toetsen tellen niet mee als les.\n• Leerlingniveaus naar keuze naast de namen tonen bij praktijkbeoordelingen en nieuwe theorietoetsen.\n• Kleine bugfixes.",
-  "pub_date": "2026-12-02T18:56:46.206Z",
+  "version": "1.3.25",
+  "notes": "Wat is nieuw?\n\n• Theorietoetsen klaarzetten en het toetsplan downloaden. Resultaten handmatig invoeren of uit MusicBox importeren.\n• De lesteller telt door na het geplande aantal en werkt ook zonder planning. Toetsen tellen niet mee als les.\n• Leerlingniveaus naar keuze naast de namen tonen bij beoordelingen\n• Kleine bugfixes.",
+  "pub_date": "2026-12-02T20:01:30.319Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeHpIOEkvUkRTRVY3aU9XQnZJUXFzN1RpajhRdDI3dVBEN3NBelRBM0UrakdGUHo3SmgyTjVSYXpxTDNhY1UzZzliQnkzMWdWYm8rTUJDU1dCZFY1M1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM3ODA0CWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6CnAyWnBnc2VVMTBMZjVJbWhydThhUitYRFZRK3hCL1dudDlJOGQ2U3VqZ1BBUTBxbjNheDhxVDhRWGZMa1ZyLzFPSGowdHFYVk5rcFFKTFY5WFREWEFBPT0K",
-      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.3.24_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeDFQa2oyWWdiSmZLSTB4YVlxUXAzT1dod0V0eDN6VFpYc0FXVFAwMU9kV0ZBcXJTM0dNYzJ0QU40dVNxbDhJM2xNWWVoS2dod3dOVjNQd29mMmlLSlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQxNjg5CWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6CmdvaXNGbWJsSVBpUGlFK0o2T2xaeTFRbFpaOVFsTVdLWEJ3Y2JETkgvUWdRTHc5VHp5SDk2aks5SGowOS9LcUZ3UU0wVmYya05KNWF3UXRxK1p4WENRPT0K",
+      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.3.25_aarch64.app.tar.gz"
     }
   }
 }
