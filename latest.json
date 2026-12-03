@@ -1,11 +1,11 @@
 {
-  "version": "1.3.30",
-  "notes": "Wat is nieuw?\n\n• Theorietoetsen klaarzetten en het toetsplan downloaden. Leg de maximale punten meteen vast en voer daarna scores in of importeer ze uit MusicBox.\n• Bij het maken van een theorietoets staan de invoervelden en het kruisje op één rij als er genoeg ruimte is.\n• MusicBox-bestanden met herhaalde vraagnummers kun je importeren. ViZ houdt de punten per vraag apart.\n• MusicBox-import loopt niet meer vast door automatisch opslaan. Bij een unieke voornaam binnen de klas stelt ViZ een leerlingkoppeling voor.\n• De lesteller telt door na het geplande aantal en werkt ook zonder planning. Toetsen tellen niet mee als les.\n• Leerlingniveaus naar keuze naast de namen tonen bij beoordelingen\n• Kleine bugfixes.",
-  "pub_date": "2026-12-03T06:27:40.213Z",
+  "version": "1.3.31",
+  "notes": "Wat is nieuw?\n\n• Theorietoetsen klaarzetten en het toetsplan downloaden. Maak eigen sjablonen en voer scores in per onderdeel of per vraag.\n• MusicBox-import rondt cijfers correct af. Bij een klein verschil kies je tussen het MusicBox-cijfer en het ViZ-cijfer.\n• Kies cijfer of O/V/G. Pas de cesuur en N-term achteraf aan voor één klas of alle gekoppelde klassen.\n• Bekijk punten of percentages per categorie, vraagdetails en RTTI-resultaten. Sterke punten en aandachtspunten staan onder elkaar.\n• Een compacte docentenlijst en één eigen resultaatpagina per leerling, zonder rubric bij theorie.\n• Deel en hergebruik rubrics, pas groepsbeoordelingen per leerling aan en toon leerlingniveaus naar keuze.\n• De lesteller telt door, ook zonder planning. Toetsen tellen niet mee als les.",
+  "pub_date": "2026-12-03T12:01:33.141Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeDNuV0F5QlZQNjgrdUlhRjl4cTQyYllSeS9Ia282M0NPU1lsc3RQMnVKbEo3WFE1Z0NHd1k4dmxLNkRNVkRlN0ZReW1tTm10UWNFMXBidXhaMnl4bVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjc5MjU4CWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6ClFZUW9iVU8vYnQ4MFJoR3JBMXpQbmhQbXROVVd1bkl3M2xkejhVc1l2WUJlUGh4UmI3YUcwVGJXL3FIY2l4ZysrNmpxVEdQV1ZxVmZTenZ5S3hucEJBPT0K",
-      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.3.30_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeDgxdHVldGNrNHp6V1REb1ZLOVk2NDVWNEZtbTZFd1VyWlV4UWFULzlEMkU5eEFXMDB2TTNpa2VNM1JlZnk0dmV2NG90S2QwYjNiTjRYZ0UzUEpCWkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk5MjkxCWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6Cm4wRkU5dHA3OVNnUTNJb081N3JDMGJsS214dHRRemVkSFdodlFXSlBLUHlFb1QyVFlqdUp4ZE5OU2ZuREdac3ZCblQ4MG5oTkR1ZFFJd1liYzByUUR3PT0K",
+      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.3.31_aarch64.app.tar.gz"
     }
   }
 }

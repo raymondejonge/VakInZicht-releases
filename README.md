@@ -12,6 +12,14 @@ en niet Apple-genotariseerd. Maak vóór installeren een actuele gegevensback-up
 Bestaande brugversies kunnen hetzelfde pakket via de ondertekende app-updater
 ontvangen. Tussenupdates zijn niet nodig.
 
+## Versie 1.3.31
+
+[Release-uitleg](RELEASE-NOTES-1.3.31.md) ·
+[Installer 1.3.31](VakInZicht%20Kunstvakken%201.3.31.pkg) ·
+[Controlesommen](CHECKSUMS-1.3.31.txt)
+
+- Vernieuwde theoriebeoordeling en MusicBox-import, met flexibelere normering, RTTI-analyse en afzonderlijke resultaatformulieren.
+
 ## Versie 1.3.30
 
 [Release-uitleg](RELEASE-NOTES-1.3.30.md) ·
