@@ -1,11 +1,11 @@
 {
-  "version": "1.3.36",
-  "notes": "Wat is nieuw?\n\n• MusicBox neemt gemaakte toetsen ook mee als vragen zijn overgeslagen.\n• Toetsanalyse: RTTI en toelichtingen onder ‘Details’.\n• Verantwoordings-PDF: beknopt of met alle vragen. Leerlingformulieren: één pagina per leerling.\n• Lesnotities typen gaat vlotter. ‘Onderwerp kiezen’ start op ‘Laatst gebruikt’.",
-  "pub_date": "2026-12-07T08:32:25.008Z",
+  "version": "1.3.37",
+  "notes": "Wat is nieuw?\n\n• Flexibel beoordelen: wijs opdrachten per leerling toe en weeg ze in procenten of aantallen.\n• Gedifferentieerd beoordelen: gebruik een rubric per leerlingniveau of opdrachtniveau.\n• Beoordeel met rubricletters. Kies een letter of een cijfer van 1–10 als eindresultaat.\n• Gebruik ook bij de nieuwe beoordelingsvormen je bestaande rubrics, groepsuitzonderingen en leerlingformulieren.\n• MusicBox neemt gemaakte toetsen ook mee als vragen zijn overgeslagen.\n• Toetsanalyse: RTTI en toelichtingen onder ‘Details’.\n• Verantwoordings-PDF: beknopt of met alle vragen. Leerlingformulieren: één pagina per leerling.\n• Lesnotities typen gaat vlotter. ‘Onderwerp kiezen’ start op ‘Laatst gebruikt’.",
+  "pub_date": "2026-12-07T13:15:52.621Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeDVDNGVES1VOcFQ5M3UzZlJ6VzFZdnFZeGp2dGVNeDE5WEl4WUtaeWxTUm44N2cvNkc4aTNBT1RGb3VoV1l2aklzemF2WVZqT1k2dzNkTnQ3Nk5pc1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjMyMzQzCWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6ClNWK2toTlFLUVZtaEEya3JYTDcvWUFCaXg4dWxJK2d5NDI2SFR3SG5pbzBwM3BnaFI2MHlOSjRBY0x1aUhWM0srdzFxVlRCSlBXMUwzK2VTV1dNWUNRPT0K",
-      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.3.36_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeDF0OWJZS1ZxRlpkSEFOSURTcmg0cFhUdGJ4bWpvNTlYdVU3VkdGdEJlMk9JOGdaakw1U3NOTURNTnBiWitvMnpaaTJHQ3YvTlB3SytpTHpVN1RxYmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ5MzUxCWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6CmdaeCtBZFZXUHA4T0o0ellZS0FHbXdtWC9yVVorN09RaW1lcFBBckxwUG1kb2lqYjJxOTFMRVc3M21za3pqYkEwc0pkdGkza29hMVdZeURyUUU5ZEJBPT0K",
+      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.3.37_aarch64.app.tar.gz"
     }
   }
 }
