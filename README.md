@@ -12,6 +12,14 @@ en niet Apple-genotariseerd. Maak vóór installeren een actuele gegevensback-up
 Bestaande brugversies kunnen hetzelfde pakket via de ondertekende app-updater
 ontvangen. Tussenupdates zijn niet nodig.
 
+## Versie 1.3.43
+
+[Release-uitleg](RELEASE-NOTES-1.3.43.md) ·
+[Installer 1.3.43](VakInZicht%20Kunstvakken%201.3.43.pkg) ·
+[Controlesommen](CHECKSUMS-1.3.43.txt)
+
+- Stabiele Planner, snel bewerken en projectbestanden met gecontroleerde leerlingkoppelingen.
+
 ## Versie 1.3.42
 
 [Release-uitleg](RELEASE-NOTES-1.3.42.md) ·
