@@ -1,0 +1,5 @@
+bf8c478a95901397a34ce0f99ee41593f9db3268dcdda1cf1b8ed3c9915f9a5b  VakInZicht Kunstvakken 1.3.46.pkg
+6e86705d106a6e2226f3ebda278ad476dc7a4810458d7c82eed49fe515bfd1ca  VakInZicht-Kunstvakken_1.3.46_aarch64.app.tar.gz
+3e4ac193d963e5234e53714004a3fc68fc80aa2d3783168962414c27d5fb2740  VakInZicht-Kunstvakken_1.3.46_aarch64.app.tar.gz.sig
+63c18519a6fd4e4030de5fed6f02591b6b0f50853177cf8ab5f83ca4e3f6249a  RELEASE-NOTES-1.3.46.md
+3476352fd7663e4eb4b4ae7a637b44efdc6e30ef1e4d9a74d5aa19072b76039f  latest.json
