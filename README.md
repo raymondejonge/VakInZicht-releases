@@ -12,6 +12,14 @@ en niet Apple-genotariseerd. Maak vóór installeren een actuele gegevensback-up
 Bestaande brugversies kunnen hetzelfde pakket via de ondertekende app-updater
 ontvangen. Tussenupdates zijn niet nodig.
 
+## Versie 1.3.48
+
+[Release-uitleg](RELEASE-NOTES-1.3.48.md) ·
+[Installer 1.3.48](VakInZicht%20Kunstvakken%201.3.48.pkg) ·
+[Controlesommen](CHECKSUMS-1.3.48.txt)
+
+- Ook meerdere rubrics uit een eigen export terugzetten, zonder bestaande rubrics te overschrijven.
+
 ## Versie 1.3.47
 
 [Release-uitleg](RELEASE-NOTES-1.3.47.md) ·
