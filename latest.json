@@ -1,11 +1,11 @@
 {
-  "version": "1.3.44",
-  "notes": "Wat is nieuw?\n\n• Projecten: verdeel en beoordeel taken en deel projecten met collega’s.\n• Plan één taak op meerdere momenten, elk met eigen leerlingen en begeleiders.\n• Markeer lesuitval per uur of dag en kies zelf hoe die eruitziet.\n• Zie hoeveel lesweken en lessen overblijven en kies welke planningsmeldingen je krijgt.\n• Praktijk: beoordeel per niveau of flexibel per leerling.\n• Theorie: verbeterde MusicBox-import, normering per klas en duidelijkere toetsanalyse.",
-  "pub_date": "2026-12-09T10:20:48.261Z",
+  "version": "1.3.45",
+  "notes": "Wat is nieuw?\n\n• Projectlijsten: druk taken per leerling, leerlingen per taak en deadlines af of bewaar ze als PDF.\n• Flexibel beoordelen: kies eerst de rubrics en stel daarna per leerling de opdrachten en weging in.\n• Neem taken over van project naar beoordeling én andersom. Cijfers en feedback blijven bij de beoordeling.\n• Deel projectbestanden met collega’s en controleer bij import welke leerlingtoewijzingen meegaan.\n• Plan één taak op meerdere momenten, elk met eigen leerlingen en begeleiders.\n• Planner: markeer lesuitval per uur en zie hoeveel lesweken en lessen overblijven. Een blokuur telt als één les.\n• Theorie: verbeterde MusicBox-import, normering per klas en duidelijkere toetsanalyse.",
+  "pub_date": "2026-12-14T09:43:21.899Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeCtCTkFkdmZtTHJzYjBrQkljV0xVV0ZMQndkL00vV2hpWjFlTWk2cW5rcUtCdkdxajIrUFFyaDVNcVQydzlTSGwxdHRtYlNZcUlVV1RsSVJEYnZ4UEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODExNjQ3CWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6CmlmOHV0emx5MExpeTNDekJlZ3RDdDI0VlFYV0tkclE1Q1hTbU9KaUcvOENoWXVYeGRiMkVwTnB0ZVFBdGR4WWtiS3N5cWE1ZXRUdkM4WDQ2blhQS0NBPT0K",
-      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.3.44_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeDVIdllNaVhKa2E0dklCU0NWc2xiSGp5OU0xdksrZFBPekJib1B0cm1UbjBpSnB2NUM0bHVTNmhpNWpGTXlUWEVYd29PYkVqTzVSZnhhaTJNVGpiVFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQxNDAwCWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6ClRhbWpGOURlT1R6ZElDcFlXSUp6OEhhZjBMT25mVk5BSnVQRXVOVVdaWEFvQlVvME9vZDlLcUdZUzViSU1ZZ1pRMy83b01FbDZFblBkNS9YcHh4NURRPT0K",
+      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.3.45_aarch64.app.tar.gz"
     }
   }
 }

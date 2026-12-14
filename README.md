@@ -12,6 +12,14 @@ en niet Apple-genotariseerd. Maak vóór installeren een actuele gegevensback-up
 Bestaande brugversies kunnen hetzelfde pakket via de ondertekende app-updater
 ontvangen. Tussenupdates zijn niet nodig.
 
+## Versie 1.3.45
+
+[Release-uitleg](RELEASE-NOTES-1.3.45.md) ·
+[Installer 1.3.45](VakInZicht%20Kunstvakken%201.3.45.pkg) ·
+[Controlesommen](CHECKSUMS-1.3.45.txt)
+
+- Projectlijsten op A4, eenvoudiger flexibel beoordelen en verbeteringen aan projectuitwisseling en Planner.
+
 ## Versie 1.3.44
 
 [Release-uitleg](RELEASE-NOTES-1.3.44.md) ·
