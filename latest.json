@@ -1,11 +1,11 @@
 {
-  "version": "1.3.50",
-  "notes": "Wat is nieuw?\n\n• Projectmonitor: voortgang en knelpunten op volledig scherm; taakstatussen direct aanpassen.\n• Verdelen: leerlingvoorkeuren invullen en met één klik bewaren en doorgaan.\n• Planner: eigen instellingenpagina, snelle weergavekeuzes en een duidelijker raster.\n• Projecten: tab Project, aantallen, projecten delen en één vaste knop Beoordelen.\n• Taken: meerdere deadlines, uitvoermomenten en keuzegrenzen.\n• Op papier: categorielijsten, leerlingdraaiboeken en rubricbundels.\n• Rubrics: gekleurde mappen, alleen doelcodes op de rubric en bundels delen of terugzetten.\n• Flexibel beoordelen: X telt als 0 punten; later verdelen of overnemen uit een project.\n• Theorie: MusicBox-import, normering en toetsanalyse.",
-  "pub_date": "2026-12-15T15:05:02.543Z",
+  "version": "1.3.51",
+  "notes": "Wat is nieuw?\n\n• Projecten: bewerk projectgegevens op de startpagina en pas begeleiders per moment aan.\n• Projectmonitor: vaste signaalkleuren, deadlinewaarschuwingen en inzicht in wie verantwoordelijk is en wanneer taken zijn beoordeeld.\n• Planner: kies kleuren, lettertypes en lijndiktes met een live voorbeeld.\n• Verdelen: leerlingvoorkeuren per hoofd- en subcategorie, met keuzegrenzen.\n• Op papier: verbeterde paginering voor projectlijsten en leerlingdraaiboeken.\n• Rubrics: deel bundels en orden rubrics in gekleurde mappen.\n• Beoordelen: pas groepsscores per leerling aan. Cijfers op 1–10; X telt als 0 punten.\n• Jaaragenda: importeer en werk afspraken makkelijker bij.\n• Weergave: extra aftellerkleuren en duidelijkere meldingen op Mac en telefoon.\n• Theorie: MusicBox-import, normering en toetsanalyse.",
+  "pub_date": "2026-12-15T23:33:16.236Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeHdwL0dpdWFhZ293RkFFZ2UySEI4Y1pkWjl0Rm5NVG9sZDBjNU9CU2wxblIrcmVDd25hRGFFQU50UTRQelh6d0Q1aE1nU0ZDelpXcTUrUHJrTlh0K3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ3MTAxCWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6CmVNTDMrUTZRazJEdjl2S29SeGxsa0doUFBrMDZBWmNXYmNiU0paVnovM2p2ckFGM1loZktYWVBmdDRjNHYwckNLWlV0blNubzAwOGJ4OVNXRkkxUkN3PT0K",
-      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.3.50_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeDJacnQ5ZXBRWnpQeW1XZlpKb1dCcDArWnFZUEtXM1hGeDBjVDhTdFpvK1BMUy9ROVgzbHRYL1V3R3puMXpIWGFmaTBtLzNHRk1BSGZ0K3hBaDB2d0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc3NTk1CWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6CnhnaUMxMk83LzhObVJpTktyNlIwZHBmZnlXK3ptZjhTMmErYUhnMjcxam5NY3B5UWtQUDNqMTZYL0IvZEthVFM0Y0d6N2VSQUk0b2VwR01OTFY5U0RBPT0K",
+      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.3.51_aarch64.app.tar.gz"
     }
   }
 }
