@@ -12,6 +12,14 @@ en niet Apple-genotariseerd. Maak vóór installeren een actuele gegevensback-up
 Bestaande brugversies kunnen hetzelfde pakket via de ondertekende app-updater
 ontvangen. Tussenupdates zijn niet nodig.
 
+## Versie 1.3.52
+
+[Release-uitleg](RELEASE-NOTES-1.3.52.md) ·
+[Installer 1.3.52](VakInZicht%20Kunstvakken%201.3.52.pkg) ·
+[Controlesommen](CHECKSUMS-1.3.52.txt)
+
+- Planner met kleur per dagvak of agenda-afspraak, rustigere tellingen en zonder dubbele uitvaltekst.
+
 ## Versie 1.3.51
 
 [Release-uitleg](RELEASE-NOTES-1.3.51.md) ·
