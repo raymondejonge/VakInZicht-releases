@@ -1,11 +1,11 @@
 {
-  "version": "1.3.56",
-  "notes": "Wat is nieuw?\n\n• Planner: kies apart gekleurde tekst of blokjes en Groot of Passend in beeld.\n• Dezelfde taak staat waar mogelijk op één lijn binnen een week.\n• Takenlijst: meer witruimte; het aantal momenten lijnt uit met de datum. Plekken blijven aanklikbaar.\n• Taakplanning: neem een datum over of zet een deadline of uitvoering om zonder de datum opnieuw in te voeren.\n• Planner op papier en in PDF: uitvaltekst volgt de markering.\n• Verdelen: reken plekken en keuzegrenzen door. Taken kunnen verplicht samen.\n• Monitor: signaalkleuren, taakdetails en deadlines in lesdagen.\n• MusicBox: sla een leerling zonder koppeling bewust over voor die import.\n• Rubrics: herkenbare koppelingen, mappen en deelbare bundels.\n• Beoordelen: groepsscores per leerling en cijfers 1–10.\n• Jaaragenda: eenvoudiger importeren en bijwerken.\n• Weergave: aftellerkleuren en duidelijkere meldingen op Mac en telefoon.",
-  "pub_date": "2026-12-16T11:16:16.293Z",
+  "version": "1.3.57",
+  "notes": "Wat is nieuw?\n\n• Aantallen: pas klas, keuzegrenzen en taakplekken aan. Zie meteen waar het niet uitkomt.\n• Takenlijst: vaste datumkolommen en lichtere tekst bij lege velden.\n• Begeleiderslijst: eigen taken, leerlingen, deadlines en uitvoermomenten op papier of als PDF.\n• Plannerbalk: alleen resterende projectlessen, lesweken en uitval.\n• Planneropmaak: subtiele tekstvlakjes; stel kleuren en formaat apart in.\n• Dezelfde taak staat waar mogelijk bovenaan en op één lijn binnen een week.\n• Taakplanning: hergebruik de datum bij wisselen tussen deadline en uitvoering.\n• Afdruk en PDF: uitvaltekst volgt de markering.\n• Verdelen: taken kunnen verplicht samen.\n• Monitor: signaalkleuren, taakdetails en deadlines in lesdagen.\n• MusicBox: sla een leerling zonder koppeling over bij het importeren.\n• Rubrics: herkenbare koppelingen, mappen en deelbare bundels.\n• Beoordelen: groepsscores per leerling en cijfers 1–10.\n• Jaaragenda: eenvoudiger importeren en bijwerken.\n• Weergave: aftellerkleuren en duidelijkere meldingen op Mac en telefoon.",
+  "pub_date": "2026-12-16T13:07:50.723Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeHpWOHFxZ2tnS0NVKzd3T2ltY1hqc2sxdFZoWWlOM1hXb2RaTjZNVDFpOUc2dzNLRjRKTDB3bFpLRW41VmFTSWxiRmpsL2xabEE4NnlFUG5aUi9RM2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE5Nzc1CWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6CjZFbjZhT29oNm9QNVlQQjRaYTJ3Q2hiS1JobUtUNnZHRDhJRXBlbVpWMyt4cUVpc0paODczbWtMUk9jbkR6bUNhWHprUkxNQm04OUY5RmhIVGJWOURRPT0K",
-      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.3.56_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeC9vUFFIeXNrVVZEc2JwVEJtOVFHd09NTC9mbmdzb2NUcWg4a2NSMlAzdStmV0ZRMEJJMExEQTQ1c0VTaFhhcFI2c1dCNjZJRU5EYzVMWXRIK2xYUXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI2NDY5CWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6CmtPWTVmTTVSZ1VwZExybW05c1JjVk5QdmJZdjJOY01HR0NVNlNzOFhuTXF4bUt3N3lxOTFCSnc1Uy9sWmp1NkptYlppbnJRVzJMN2N0c1E2ZXBRN0R3PT0K",
+      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.3.57_aarch64.app.tar.gz"
     }
   }
 }
