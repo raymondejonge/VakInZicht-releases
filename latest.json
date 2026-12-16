@@ -1,11 +1,11 @@
 {
-  "version": "1.3.55",
-  "notes": "Wat is nieuw?\n\n• Takenlijst: klik op ‘plekken’ om het aantal aan te passen, ook bij meerdere momenten.\n• Rubrics: blauw als ze gekoppeld zijn, lichtgrijs met een plusje als je ze nog kunt koppelen.\n• Taakplanning: alleen een waarschuwing bij wisselen tussen één en meerdere momenten als er leerlingen zijn toegewezen.\n• Planner: papierstijl of ruime weergave, eigen kleuren en lettertypes. Uitvaltekst volgt de markering, ook in PDF.\n• Verdelen: taken kunnen verplicht samen. Reken plekken en keuzegrenzen vooraf door.\n• Monitor: signaalkleuren, taakdetails en deadlines in lesdagen.\n• MusicBox: sla een leerling zonder koppeling bewust over voor die import.\n• Rubrics en cijfers: deelbare bundels, mappen, groepsscores per leerling en cijfers 1–10.\n• Jaaragenda: eenvoudiger importeren en bijwerken.\n• Weergave: aftellerkleuren en duidelijkere meldingen op Mac en telefoon.",
-  "pub_date": "2026-12-16T10:42:50.449Z",
+  "version": "1.3.56",
+  "notes": "Wat is nieuw?\n\n• Planner: kies apart gekleurde tekst of blokjes en Groot of Passend in beeld.\n• Dezelfde taak staat waar mogelijk op één lijn binnen een week.\n• Takenlijst: meer witruimte; het aantal momenten lijnt uit met de datum. Plekken blijven aanklikbaar.\n• Taakplanning: neem een datum over of zet een deadline of uitvoering om zonder de datum opnieuw in te voeren.\n• Planner op papier en in PDF: uitvaltekst volgt de markering.\n• Verdelen: reken plekken en keuzegrenzen door. Taken kunnen verplicht samen.\n• Monitor: signaalkleuren, taakdetails en deadlines in lesdagen.\n• MusicBox: sla een leerling zonder koppeling bewust over voor die import.\n• Rubrics: herkenbare koppelingen, mappen en deelbare bundels.\n• Beoordelen: groepsscores per leerling en cijfers 1–10.\n• Jaaragenda: eenvoudiger importeren en bijwerken.\n• Weergave: aftellerkleuren en duidelijkere meldingen op Mac en telefoon.",
+  "pub_date": "2026-12-16T11:16:16.293Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeCs0eG1JWktyK0dzenpRN0RwRlVHSmJ1SGZlTDZOR0hnWmNOTHVZamhDY0xhNDRXY0xJRG5taUMwRlcwOWdtYlFPVkVyaFdEM3RZMVQwczE2MnEwa0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE3NzY5CWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6CmkrUkRmK1BPdndyQWRuUlVpUDVqeHN3REJ1ejNuRVdCYVZCdmZnSURnbUp6NERBRjU4d09sWkdjeTlCSDlCclhmNWpTc1gvblJ5S00rRzhUbUhjYkJBPT0K",
-      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.3.55_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeHpWOHFxZ2tnS0NVKzd3T2ltY1hqc2sxdFZoWWlOM1hXb2RaTjZNVDFpOUc2dzNLRjRKTDB3bFpLRW41VmFTSWxiRmpsL2xabEE4NnlFUG5aUi9RM2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE5Nzc1CWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6CjZFbjZhT29oNm9QNVlQQjRaYTJ3Q2hiS1JobUtUNnZHRDhJRXBlbVpWMyt4cUVpc0paODczbWtMUk9jbkR6bUNhWHprUkxNQm04OUY5RmhIVGJWOURRPT0K",
+      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.3.56_aarch64.app.tar.gz"
     }
   }
 }

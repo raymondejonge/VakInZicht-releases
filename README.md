@@ -12,6 +12,14 @@ en niet Apple-genotariseerd. Maak vóór installeren een actuele gegevensback-up
 Bestaande brugversies kunnen hetzelfde pakket via de ondertekende app-updater
 ontvangen. Tussenupdates zijn niet nodig.
 
+## Versie 1.3.56
+
+[Release-uitleg](RELEASE-NOTES-1.3.56.md) ·
+[Installer 1.3.56](VakInZicht%20Kunstvakken%201.3.56.pkg) ·
+[Controlesommen](CHECKSUMS-1.3.56.txt)
+
+- Onafhankelijke plannervormgeving en -formaat, uitlijning van taken en bestaande datums hergebruiken.
+
 ## Versie 1.3.55
 
 [Release-uitleg](RELEASE-NOTES-1.3.55.md) ·
