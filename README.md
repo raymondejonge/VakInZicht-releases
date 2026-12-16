@@ -12,6 +12,14 @@ en niet Apple-genotariseerd. Maak vóór installeren een actuele gegevensback-up
 Bestaande brugversies kunnen hetzelfde pakket via de ondertekende app-updater
 ontvangen. Tussenupdates zijn niet nodig.
 
+## Versie 1.3.54
+
+[Release-uitleg](RELEASE-NOTES-1.3.54.md) ·
+[Installer 1.3.54](VakInZicht%20Kunstvakken%201.3.54.pkg) ·
+[Controlesommen](CHECKSUMS-1.3.54.txt)
+
+- Papierstijl voor de Planner, taakdetails met tabbladen, gekoppelde taken en gecontroleerd overslaan bij MusicBox.
+
 ## Versie 1.3.53
 
 [Release-uitleg](RELEASE-NOTES-1.3.53.md) ·
