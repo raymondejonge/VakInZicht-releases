@@ -1,11 +1,11 @@
 {
-  "version": "1.3.62",
-  "notes": "Wat is nieuw?\n\n• Leerlingformulier: één projectcode, instellingen en inzendingen bij elkaar. In één keer goedkeuren, met controle op de voornaam.\n• Taakverdeling: keuzeoverzicht, suggesties op basis van kwaliteiten en een instelbare conceptindeling.\n• Projecten: ruimer notitiebord; ViZ onthoudt je laatst geopende project.\n• Planner: sneller afdrukken en PDF maken; bewerken op volledig scherm.\n• Jaaragenda: makkelijk importeren, weekenddagen standaard uit en alle dagafspraken zichtbaar bij lesuitval.\n• Lesnotities: sneller typen en een overzichtelijker conceptvenster.\n• Rubrics en cijfers: delen, hergebruiken, groepsscores per leerling en cijfers op schaal 1–10.\n• Weergave: extra aftellerkleuren en duidelijkere meldingen op Mac en telefoon.",
-  "pub_date": "2026-12-17T13:42:47.012Z",
+  "version": "1.3.63",
+  "notes": "Wat is nieuw?\n\n• Conceptindeling: het juiste aantal momenten per leerling; bekijken per leerling, opdracht of categorie.\n• Taakverdeling: voorkeuren en passende kwaliteiten tellen apart mee. Inzendingen samen goedkeuren; voorkeuren per leerling of klas wissen.\n• Projecten: notitiebord zoals Taken, met versleepbare kaarten. Rustiger startscherm; ViZ onthoudt je laatste project.\n• Jaaragenda: standaard Planner, ‘Vandaag’ gemarkeerd en meer ruimte bij ingeklapt menu. Eenvoudig importeren.\n• Projectplanner: bewerken op volledig scherm, sneller afdrukken en PDF maken.\n• Lesnotities: sneller typen, overzichtelijke concepten en alle dagafspraken beschikbaar bij lesuitval.\n• Rubrics en cijfers: delen, hergebruiken, groepsscores per leerling en cijfers op schaal 1–10.\n• Weergave: extra aftellerkleuren en duidelijkere meldingen op Mac en telefoon.",
+  "pub_date": "2026-12-17T20:00:41.829Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeCtiN0pRY3c4cFJISWFaTlBReHl4eG9uZ0VlQ1ZOTGxpMnBVU1kyVHJFcWg1SG1YeTZDNU9Ob252bkRLbUF0YTZTOWVkSnlTYWlXTWhITFJrcjQ3NndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTE0OTY1CWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6CnVpTXQ5QWZzQTUrUGlKNjEzeGZINEkvR2xzUnBGb1Q3bjBzWEJJS0ZzT2oxbThBQnNzSElIODRPQ1JwU3pZQWJIcEc4bmN4UGVFbmpiQWVJYndybENBPT0K",
-      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.3.62_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeHhYUWdOK0RCYkNYbUZJSGNVU3YrRkNCZDRtaC9CVlFNUDM5dSs5emVqUStKQmFiaFlzNnIyT0tQV1RSWWNCaG9LdGw0OGZVcEwra0Z6L05GTDlkOHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM3NjQwCWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6ClhNWm9Dc3lzMTRmdExORlg4c0EybUQzWFlNRWdLOTNOV0lZdUUwNGNDM1dBbTNjcGM0US9NMnlVektmaVZXZFcrV1dQdWVNUHJYMm0yUVBJUmFxOUFBPT0K",
+      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.3.63_aarch64.app.tar.gz"
     }
   }
 }
