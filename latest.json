@@ -1,11 +1,11 @@
 {
-  "version": "1.3.66",
-  "notes": "Wat is nieuw?\n\n• Webformulieren: standaard aan bij je ViZ-account. Snelkoppelingen bij alle drie de cloudfuncties.\n• Inzendingen: ruimere naamkolommen, ingeklapte details en meerdere passende inzendingen tegelijk goedkeuren.\n• Projecttaken: wijs leerlingen één keer toe en plan duo’s en uitvoermomenten apart.\n• Onderwijsniveaus: aanbod per leerjaar, niveaus per beoordeling aan of uit en het geregistreerde niveau per leerling als standaard. Afwijken kan.\n• Flexibel beoordelen: één keuze voor O/V/G of cijfer, met uitzonderingen per opdracht. Omzettingen bij Eindresultaat en controle.\n• Projecten: verdergaan in je laatste project, voorkeuren en kwaliteiten apart meewegen en notities verslepen.\n• Jaaragenda: eenvoudiger importeren, standaard Planner en een duidelijke markering voor ‘Vandaag’.\n• Rubrics delen, groepsscores per leerling aanpassen en cijfers op schaal 1–10. Extra aftellerkleuren en duidelijkere meldingen.",
-  "pub_date": "2026-12-21T09:12:14.907Z",
+  "version": "1.3.67",
+  "notes": "Wat is nieuw?\n\n• Webformulieren: makkelijker openen, delen en sluiten. Groepeer kwaliteiten onder eigen koppen; lange woorden breken netjes af.\n• Inzendingen: meer ruimte voor namen, details ingeklapt en passende inzendingen tegelijk goedkeuren.\n• Flexibel beoordelen: één invoerstandaard, duidelijkere weging en twee scrollbare lijsten bij Leerlingen verdelen.\n• Gedifferentieerd beoordelen: rubrics per niveau en een aparte leerlingenlijst. Bewaar een vak- of opdrachtniveau voor later en bekijk het verloop door het jaar.\n• Niveau leerling blijft zoals geregistreerd. Onderwijsniveaus stel je per leerjaar in; opdrachtniveaus kun je zelf benoemen.\n• Beoordelingswizard: standaard Individueel. Bij theorietoetsen kies je het resultaat op één plek.\n• Projecttaken één keer toewijzen, duo’s en uitvoermomenten apart plannen. ‘Vandaag’ valt op in de Jaaragenda.\n• Rubrics delen, groepsscores per leerling aanpassen en cijfers op schaal 1–10. Extra aftellerkleuren en duidelijkere meldingen.",
+  "pub_date": "2026-12-21T12:53:50.707Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeDBHcjYwVWlScy8wWkJzc3MySVdsMlV0dkZDblo0OHpZWmd6cU1jdzBJSVBqWGcxZVkzbGVyV1FEV0RpUE01NmlabGlZNGhxWmFOVDMycnY1ak1qK3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ0MzMzCWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6CktOeVNoenZyYWdKbG5RN21kQk9iM21SUFhKRGRoTU1mU0lRMU0yaTJBczNsaHVmaUU0TUFtc1BQWjZTcjB6YnNQT0JTWHo0cWpCa3FiMXkwZzgyK0FRPT0K",
-      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.3.66_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeCtoVlYveEZyT1U0YUR4UHRPb3NZSlFGMHB5U1c0dmYvbWowN3RaQ3dQQTJETGhnNHcvSHBnMUpLYnRtdG1jdEl2aXVhbStvU05YaEYyMGphb2JMMGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU3NjI5CWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6CkpnRzZ3VEVFclZqcXREUEY5OXdVYk4zTjlxcmpTU3pveENFRE9IdWhkcGFCdFNQQ3p3b0VvNkFNRnZWd0ZVeXh3MUR0TXhCcG5QU3lNY1RTeHBxT0NRPT0K",
+      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.3.67_aarch64.app.tar.gz"
     }
   }
 }

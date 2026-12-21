@@ -12,6 +12,14 @@ en niet Apple-genotariseerd. Maak vóór installeren een actuele gegevensback-up
 Bestaande brugversies kunnen hetzelfde pakket via de ondertekende app-updater
 ontvangen. Tussenupdates zijn niet nodig.
 
+## Versie 1.3.67
+
+[Release-uitleg](RELEASE-NOTES-1.3.67.md) ·
+[Installer 1.3.67](VakInZicht%20Kunstvakken%201.3.67.pkg) ·
+[Controlesommen](CHECKSUMS-1.3.67.txt)
+
+- Leerling- en opdrachtniveaus, duidelijker beoordelen en een overzichtelijker webformulier.
+
 ## Versie 1.3.66
 
 [Release-uitleg](RELEASE-NOTES-1.3.66.md) ·
