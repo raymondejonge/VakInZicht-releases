@@ -1,11 +1,11 @@
 {
-  "version": "1.3.68",
-  "notes": "Wat is nieuw?\n\n• Taakverdeling: verdelen en herverdelen, toewijzingen vastzetten of verwijderen en de indeling gecontroleerd leegmaken en herstellen.\n• Kaarten per taak en leerling. Klik op een telling voor de details en zie bij een knelpunt welke taken en tijdvakken botsen.\n• Leerlingvoorkeuren zijn optioneel. Maak of bewerk het webformulier op een eigen pagina, bewaar een lokaal concept en controleer inzendingen apart.\n• Flexibel beoordelen met één invoerstandaard en duidelijkere weging. Gedifferentieerd beoordelen met rubrics per niveau en herbruikbare vak- en opdrachtniveaus.\n• Rubrics delen en hergebruiken, groepsscores per leerling aanpassen en cijfers op schaal 1–10.\n• Jaaragenda makkelijker bijwerken, meer aftellerkleuren en duidelijkere meldingen.",
-  "pub_date": "2026-12-22T07:17:36.084Z",
+  "version": "1.3.69",
+  "notes": "Wat is nieuw?\n\n• Leerlingregistraties toont eerst de leerlingen met een signaal. Je kunt de hele klas uitklappen.\n• Resultaten en Leerlingregistraties delen één venster voor afdrukken en PDF, met een live voorbeeld.\n• Druk af per klas, per leerjaar of voor alle klassen. Combineer resultaten en registraties per leerling of kies losse lijsten.\n• Taakverdeling: herverdelen, toewijzingen vastzetten en per taak of leerling zien waar het knelt.\n• Leerlingvoorkeuren zijn optioneel. Het webformulier heeft een eigen pagina voor maken en bewerken.\n• Flexibel beoordelen met duidelijkere weging. Gedifferentieerd beoordelen met herbruikbare vak- en opdrachtniveaus.\n• Rubrics delen en hergebruiken, groepsscores per leerling aanpassen en cijfers op schaal 1–10.\n• Jaaragenda makkelijker bijwerken, meer aftellerkleuren en duidelijkere meldingen.",
+  "pub_date": "2026-12-29T10:35:43.039Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeDh0cHJNMXBML1Jhd1o2Z0F6NWhYVCtNWnNlYURySWdZR2xtMnlpdUhwUTlPb28wNzgyUG5jSVk1K1JnODdMWGFKQ2J5NVIrdDFMVkM1ZGtrRFFYR1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTIzODU0CWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6CmJPSGFaZEhsakRjT1BPcFRwZHczVU1ZQjJoRmxRbldTbEtZbk5hZCtKcEtmTFRRRVpTSExia2xKUzhITTBWcE5LRk40SXByUmYvTk9MQVVGUHV2Y0R3PT0K",
-      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.3.68_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeDBza1Bqb3F6QWJVWmJjNjRnaHpnSEZXaXNsQ1F2eXBCYWQ1Qzh3QWRFbVNwaW42dzZLY1g5RzB5UU1qLzJ2WXVVK3AxMDdoNGF3ck5Fa3FVZ0VOZUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQwNTQxCWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6CkdsSHpydEVHZm5UZkdYa2V2NXUrOUdOalRXRG9BZWdERS9pZ1U3U01uZGNhTlVOWS8wb25WaUgwMmFjYWpiVXRLVzdkMHdiRUxFamNIbitrajFGZ0FRPT0K",
+      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.3.69_aarch64.app.tar.gz"
     }
   }
 }
