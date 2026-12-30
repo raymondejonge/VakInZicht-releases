@@ -1,11 +1,11 @@
 {
-  "version": "1.3.71",
-  "notes": "Wat is nieuw?\n\n• Geïmporteerde rubrics kun je direct aanpassen en opslaan, zonder kopie.\n• Op papier: kies klassen, resultaatdetails, registratiekolommen en afdrukrichting.\n• Registraties: ook gekleurde aantallen staan op één lijn. Het aantal gecontroleerde lessen staat bovenaan per klas.\n• Kies per afdruk of je de subtotalen Theorie en Praktijk wilt tonen, als die optie in ViZ aanstaat.\n• Rubrics kiezen: blader door je bestaande mappen in een lijst die apart scrolt.\n• Leerlingregistraties toont eerst leerlingen met een signaal. Resultaten en registraties delen één afdrukvenster.\n• Herverdeel taken en zet keuzes vast. Leerlingvoorkeuren blijven optioneel via het webformulier.\n• Beoordeel flexibel met vak- en opdrachtniveaus. Deel rubrics, pas groepsscores per leerling aan en gebruik cijfers op schaal 1–10.\n• Werk de jaaragenda makkelijker bij, kies extra aftellerkleuren en krijg duidelijkere meldingen.",
-  "pub_date": "2026-12-29T14:49:13.230Z",
+  "version": "1.3.72",
+  "notes": "Wat is nieuw?\n\n• SOM: werk bestaande groepen bij via Updaten, of voeg via Uploaden ook nieuwe groepen toe.\n• Kies stamgroepen, lesgroepen en leerlingniveaus apart of samen. Bekijk alle gekozen wijzigingen in één eindcontrole.\n• Op papier: kies klassen, resultaten, registraties, subtotalen en afdrukrichting. Registraties met een signaal staan vooraan.\n• Bewerk geïmporteerde rubrics zonder kopie en kies rubrics uit je eigen mappen.\n• Herverdeel taken en zet keuzes vast. Leerlingvoorkeuren via het webformulier blijven optioneel.\n• Deel en hergebruik rubrics, pas groepsscores per leerling aan en beoordeel flexibel op niveau of op schaal 1–10.\n• Werk de jaaragenda makkelijker bij, kies extra aftellerkleuren en krijg duidelijkere meldingen op Mac en telefoon.",
+  "pub_date": "2026-12-30T07:01:10.985Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeDFxRGx3aVN0Y0t6bE0rcW8wbHZ6U3dGK0RQNmpsN1pWbzZ5M0ZmcUhSUklWMVZKbEQ2eWxyMVVVenVOM0gvMmlWVElVVitGVWR3Sk9YMlRnY1BLbGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU1NzUxCWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6Cmhrek5HNHhlMStrOVcraGpEODJmbGVuQlY0MHdIQ2FRU3UzS0xRZWtrYmFPMTVramgvV203dkNvUXhVcUlLWUNCd2pzSGJCVFViOHVUMVRDVzF2YkFRPT0K",
-      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.3.71_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeHlkejJURUtUa08vZjl6K0ZUcWRRNGxwYXFBeDVQL1NscGdha3BFT0pEak4yeXloRDJPaTF3SXkySE9kaXQyNUZ2MnV2UEkyZzdJaDd3Qm4wZXZCTUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjE0MDY5CWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6CkhaRU1Kd0Y5eXJjdVF3YzN1VU16eExjNTNwRk83dkZRQnpxOGRaa0VJSHppR2ZIM0lXQ2hUVWVrK2hEKzRqcU9rbUY1Y25SeExkbDljaTBKanBuWkJRPT0K",
+      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.3.72_aarch64.app.tar.gz"
     }
   }
 }
