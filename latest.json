@@ -1,11 +1,11 @@
 {
-  "version": "1.4.0",
-  "notes": "Wat is nieuw?\n\n• Taken: deel post-its en checklists met collega’s via je ViZ-account. Nieuwe kaarten zijn standaard privé.\n• Accepteer of weiger uitnodigingen. Voeg samen punten toe en zie wie wat heeft afgevinkt.\n• Draag een gedeelde kaart over of herstel als eigenaar een verwijderde kaart binnen 30 dagen.\n• SOM: werk groepen bij of voeg ze toe. Kies stamgroepen, lesgroepen en leerlingniveaus en controleer alles in één keer.\n• Op papier: kies klassen, resultaten, registraties, subtotalen en afdrukrichting. Leerlingen met signalen staan vooraan.\n• Bewerk geïmporteerde rubrics zonder kopie en kies rubrics uit je eigen mappen.\n• Herverdeel taken en zet keuzes vast. Leerlingvoorkeuren via het webformulier blijven optioneel.\n• Deel en hergebruik rubrics, pas groepsscores per leerling aan en beoordeel op niveau of op schaal 1–10.\n• Werk de jaaragenda makkelijker bij, kies extra aftellerkleuren en krijg duidelijkere meldingen op Mac en telefoon.",
-  "pub_date": "2027-01-01T20:23:07.610Z",
+  "version": "1.4.1",
+  "notes": "Wat is nieuw?\n\n• Deel post-its en checklists, ontvang pop-ups en oefen in een apart testvenster.\n• Werk klassen, lesgroepen en leerlingniveaus bij met de vernieuwde SOM-import.\n• Bekijk en print resultaten en leerlingregistraties samen, per klas of leerjaar.\n• Plan projecten en verdeel taken met leerlingvoorkeuren en een conceptcontrole.\n• Beoordeel flexibel en bewerk geïmporteerde rubrics zonder kopie.",
+  "pub_date": "2027-01-02T14:39:42.414Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeHhJQ2JiL0tXWEo3L21nSFovTERjY0JqSXlPR2t4UXROOXBDM0c2emFBVWxFbHg3RmFUdWNUcmtkR09iMnZDVk55YmlnWG1sSVZKM0JMTmgwWXlXdkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODM0OTg2CWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6CjBaemJVbW5RYUNnRUxIR2RNRnZQWVZleTB1d0pqWWU4TXVldkJvaHhzM04wanpINUxrUUYwbmVVNFNSckFNZDZqM3pqZXZLdmM4TjJoLzgrOWdTUkNRPT0K",
-      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.4.0_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSW11MkVjeEloeCtOOGFrb0liQzMvRlI2bzhTMEI3dnM2UWhRUTArVnMvV3VRYkRhSmJDWTcxQkRJN3d6WWtuczlwQkpyMmJmL0FsN0dsdExOeUlodmkxbk5HbXk2Q1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTAwNzgxCWZpbGU6VmFrSW5aaWNodCBLdW5zdHZha2tlbi5hcHAudGFyLmd6Ck1OZDJyZ0o0THVTcEtIaXhtMWhlQTZyRld6Q04xRVVuVmdib214L2lNa1FBUU9qYnVCZmZTenhuaWd3dktxalR1NE84QWJUQ28rL1UyN2M4c0dmaUNnPT0K",
+      "url": "https://raw.githubusercontent.com/raymondejonge/VakInZicht-releases/main/VakInZicht-Kunstvakken_1.4.1_aarch64.app.tar.gz"
     }
   }
 }

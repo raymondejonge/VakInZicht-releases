@@ -12,6 +12,14 @@ en niet Apple-genotariseerd. Maak vóór installeren een actuele gegevensback-up
 Bestaande brugversies kunnen hetzelfde pakket via de ondertekende app-updater
 ontvangen. Tussenupdates zijn niet nodig.
 
+## Versie 1.4.1
+
+[Release-uitleg](RELEASE-NOTES-1.4.1.md) ·
+[Installer 1.4.1](VakInZicht%20Kunstvakken%201.4.1.pkg) ·
+[Controlesommen](CHECKSUMS-1.4.1.txt)
+
+- Deelpop-ups, een apart testvenster en een compacter post-itmenu.
+
 ## Versie 1.4.0
 
 [Release-uitleg](RELEASE-NOTES-1.4.0.md) ·
